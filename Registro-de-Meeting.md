@@ -15,3 +15,10 @@ El día 30-09 se realizó la 3er reunión virtual donde vimos los siguientes pun
 - Se asignaron tareas (TK) para cada integrante relacionadas con las US vistas en las meeting anteriores para luego cargarlas en las issues.
 - Se acordó la participación de algunos integrantes para armar las Especificación de requerimientos de software IEEE830.
 - Se acordó nueva reunión para el día Domingo 02-10 a las 20hs para revisar los puntos anteriores y finalizar con el Sprint 0.
+
+## 4ta Meeting:
+El 02/10 se realizó la cuarta rerunión en dónde se realizó:
+
+Se verificó las tareas realizadas y el mapa de sitio.
+se controló el contenido hasta el momento de los requerimientos y se evacuaron dudas.
+se definió los últimos pasos para terminar la primera parte del proyecto.
